@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "практика 3.1", "практика 3.1\практика 3.1.csproj", "{97ECB8BF-1E74-42D9-9C54-35CEB55C89B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pract10tests", "pract10tests\pract10tests.csproj", "{EAF7A13C-F65E-496C-8038-D97E7EC038B3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97ECB8BF-1E74-42D9-9C54-35CEB55C89B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97ECB8BF-1E74-42D9-9C54-35CEB55C89B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97ECB8BF-1E74-42D9-9C54-35CEB55C89B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97ECB8BF-1E74-42D9-9C54-35CEB55C89B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EAF7A13C-F65E-496C-8038-D97E7EC038B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAF7A13C-F65E-496C-8038-D97E7EC038B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAF7A13C-F65E-496C-8038-D97E7EC038B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAF7A13C-F65E-496C-8038-D97E7EC038B3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B6505751-3E0A-4B24-A38F-7BD7E6EF29C0}
+	EndGlobalSection
+EndGlobal
